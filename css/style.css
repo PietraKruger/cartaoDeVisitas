@@ -1,0 +1,36 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.titulo {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+    background-repeat: no-repeat;
+    padding-left: 1rem;
+}
+
+.subtitulo {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 0.5rem;
+}
+
+.introducao {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-self: center;
+    background-color: rgba(152, 234, 255, 0);
+    text-align: center;
+    border-radius: 1rem;
+    width: 50rem;
+    height: 8rem;
+    margin-left: 35rem;
+}
